@@ -1,5 +1,33 @@
-12345678910
-hihihihihhih
-abcdefghijkl
-!@#$%^&*()_+
-(+_)(*&^%$#@)
+📝 Git & GitHub Cheat Sheet (Minimal)
+
+🔹 Setup
+git init                 # Start git in a folder
+git clone <url>          # Copy repo from GitHub
+git config user.name ""  # Set name
+git config user.email "" # Set email
+
+🔹 Everyday Workflow
+git status               # Show changes
+git add <file>           # Stage file
+git add .                # Stage all files
+git commit -m "msg"      # Save snapshot
+git push origin main     # Push changes
+git pull origin main     # Get latest code
+
+🔹 Branching
+git branch               # List branches
+git branch new-feature   # Create branch
+git checkout new-feature # Switch branch
+git merge new-feature    # Merge into current
+git branch -d new-feature# Delete branch
+
+🔹 Undo / Fix
+git restore <file>       # Undo changes (unstaged)
+git reset HEAD <file>    # Unstage file
+git log                  # Show commit history
+git checkout <commit>    # Move to old commit
+
+🔹 Remote
+git remote -v               # Show remotes
+git remote add origin <url> # Link repo
+git push -u origin main     # First push (set upstream)
