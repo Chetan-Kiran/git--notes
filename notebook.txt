@@ -30,4 +30,6 @@ git checkout <commit>    # Move to old commit
 🔹 Remote
 git remote -v               # Show remotes
 git remote add origin <url> # Link repo
+git branch -M main        # renames master → main
 git push -u origin main     # First push (set upstream)
+git push                   #second push
